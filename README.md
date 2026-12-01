@@ -4,6 +4,10 @@
 
 이 저장소는 주문 실행과 운영 점검을 다룹니다. 전략의 수익성은 별도로 평가합니다.
 
+## 지원 거래소
+
+`STRATEGY_EXCHANGES`로 Binance·OKX·Gate.io 중 두 곳 이상을 골라 짝을 지을 수 있습니다(기본값 `binance,okx`). Hyperliquid 연동 모듈(`src/hyperliquid_f_module`)도 같은 구조(api·exchange·websocket_manager)로 들어 있습니다.
+
 ## 기능
 
 - REST API·WebSocket으로 호가, 계좌, 포지션, 주문, 체결, 펀딩비 상태 수집
